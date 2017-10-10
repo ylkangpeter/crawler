@@ -82,7 +82,8 @@ public class MyCrawler extends WebCrawler {
                     String title = e.select("div h2 a").text();
                     if (util.isMatch(title)) {
                         String itemUrl = e.select("div h2 a").attr("href");
-                        String desc = e.select("div div.lrInfo p").text();
+//                        String desc = e.select("div div.lrInfo p").text();
+                        String desc = "";
                         try {
                             String msg = String.format("%s\r\n%s\r\n%s\r\n%s\r\n", time, title, itemUrl, desc);
                             logger.info("found match: \n" + msg);
